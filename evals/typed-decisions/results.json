@@ -1,0 +1,19 @@
+{
+  "endpoint": "https://api.typellm.ai/v1/systemone",
+  "model": "default",
+  "n_cases": 400,
+  "n_decisions": 2000,
+  "accuracy": 0.733,
+  "kl_from_gold": 0.5811273873082327,
+  "brier": 0.18443562841697542,
+  "ece": 0.09460855835300065,
+  "accuracy_by_type": {
+    "noul": 0.7933,
+    "choice": 0.7533,
+    "score": 0.6725
+  },
+  "latency_s_per_case": {
+    "p50": 0.5546049169934122,
+    "p95": 1.5586682919965824
+  }
+}
